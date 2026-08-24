@@ -1,0 +1,8 @@
+{
+  "name": "xj-hospital-reg-backend",
+  "version": "1.0.0",
+  "description": "郑州西京白癜风医院 挂号数据后端 (Vercel)",
+  "dependencies": {
+    "@vercel/kv": "^1.0.1"
+  }
+}
